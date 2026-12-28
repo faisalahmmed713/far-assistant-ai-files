@@ -9,7 +9,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        file: [engine.zip, small.gguf, medium.gguf, strong.gguf, very.gguf, top.gguf]
+        file: [light.gguf, standard.gguf, pro.gguf, max.gguf, ultra.gguf]
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}

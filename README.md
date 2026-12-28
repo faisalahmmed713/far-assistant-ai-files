@@ -5,8 +5,8 @@ FAR Assistant downloads these when its user presses Download. They are unchanged
 | File | What | Made by | Licence |
 |---|---|---|---|
 | engine.zip | llama.cpp b13739, Windows x64, Vulkan | The ggml authors, https://github.com/ggml-org/llama.cpp | MIT (LICENSE-MIT.txt) |
-| small.gguf | Qwen3.5 2B, GGUF Q4_K_M | Alibaba Cloud; converted by bartowski | Apache 2.0 (LICENSE-APACHE.txt) |
-| medium.gguf, strong.gguf, very.gguf | Gemma 4 E2B, E4B, 26B, GGUF Q4_0 | Google DeepMind; converted by ggml-org | Apache 2.0 (LICENSE-APACHE.txt) |
-| top.gguf | Gemma 4 31B, GGUF Q4_K_M | Google DeepMind; converted by bartowski | Apache 2.0 (LICENSE-APACHE.txt) |
+| light.gguf, standard.gguf, pro.gguf | Qwen3.5 2B, 4B, 9B, GGUF Q4_K_M | Alibaba Cloud; converted by bartowski | Apache 2.0 (LICENSE-APACHE.txt) |
+| max.gguf | Gemma 4 26B, GGUF Q4_0 | Google DeepMind; converted by ggml-org | Apache 2.0 (LICENSE-APACHE.txt) |
+| ultra.gguf | Gemma 4 31B, GGUF Q4_K_M | Google DeepMind; converted by bartowski | Apache 2.0 (LICENSE-APACHE.txt) |
 
 The exact page of each original stands in `files.json`. This page is not run by or connected with the makers of these files.
